@@ -1,0 +1,16 @@
+order_id,customer_id,customer_name,city,date,sales
+1,101,John Doe,Bangalore,2024-01-05,5000
+2,102,Jane Smith,Mumbai,2024-01-07,7000
+3,103,Amit Kumar,Delhi,2024-01-10,3000
+4,104,Priya Sharma,Bangalore,2024-01-12,8000
+5,105,Rahul Verma,Chennai,2024-01-15,2000
+6,101,John Doe,Bangalore,2024-02-01,6000
+7,106,Anjali Mehta,Mumbai,2024-02-03,9000
+8,107,Vikram Singh,Delhi,2024-02-05,
+9,108,Sneha Reddy,Chennai,2024-02-08,4000
+10,109,Arjun Nair,Bangalore,2024-02-10,10000
+11,110,Karan Patel,Mumbai,2024-03-01,7500
+12,103,Amit Kumar,Delhi,2024-03-03,3500
+13,111,Neha Gupta,Chennai,2024-03-05,4500
+14,112,Rohit Jain,Bangalore,2024-03-08,5500
+15,113,Meera Iyer,Mumbai,2024-03-10,
